@@ -5,7 +5,6 @@ COLLATE utf8mb4_unicode_ci;
 
 USE store_db;
 
--- جدول المستخدمين
 CREATE TABLE users (
     id INT AUTO_INCREMENT PRIMARY KEY,
     username VARCHAR(100) NOT NULL UNIQUE,
@@ -13,7 +12,7 @@ CREATE TABLE users (
     account_type ENUM('admin', 'enduser') NOT NULL
 );
 
--- جدول المنتجات
+
 CREATE TABLE products (
     id INT AUTO_INCREMENT PRIMARY KEY,
     product_name VARCHAR(150) NOT NULL,
